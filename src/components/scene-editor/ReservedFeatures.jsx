@@ -2,7 +2,7 @@ import React from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
-import { Mic, Waveform, Sparkles, RefreshCw, PlayCircle, Clapperboard, Lock } from "lucide-react";
+import { Mic, Activity, Sparkles, RefreshCw, PlayCircle, Clapperboard, Lock } from "lucide-react";
 import {
   Tooltip,
   TooltipContent,
@@ -45,7 +45,7 @@ export default function ReservedFeatures({ sceneId }) {
               <TooltipTrigger asChild>
                 <div>
                   <Button variant="outline" className="w-full" disabled>
-                    <Waveform className="w-4 h-4 mr-2" />
+                    <Activity className="w-4 h-4 mr-2" />
                     Analyze Emotion
                   </Button>
                 </div>
