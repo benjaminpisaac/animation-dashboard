@@ -1,21 +1,11 @@
-import Home from './pages/Home';
-import ProjectScenes from './pages/ProjectScenes';
-import SceneEditor from './pages/SceneEditor';
-import PuppetManager from './pages/PuppetManager';
-import RenderQueue from './pages/RenderQueue';
-import Layout from './Layout.jsx';
-
-
-export const PAGES = {
-    "Home": Home,
-    "ProjectScenes": ProjectScenes,
-    "SceneEditor": SceneEditor,
-    "PuppetManager": PuppetManager,
-    "RenderQueue": RenderQueue,
-}
+import Dashboard from './pages/Dashboard';
+// keep your existing imports above/below
 
 export const pagesConfig = {
-    mainPage: "Home",
-    Pages: PAGES,
-    Layout: Layout,
+  Pages: {
+    // keep existing pages here…
+    dashboard: Dashboard,        // ← add this line
+  },
+  Layout,                         // whatever your file already exports
+  mainPage: 'dashboard',          // ← optional: make Dashboard the home page
 };

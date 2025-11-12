@@ -1,0 +1,19 @@
+{
+  "manifest_version": "1.1.0",
+  "puppets": [
+    {
+      "puppet_id": "NARRATOR_v1",
+      "display_name": "Narrator",
+      "triggers": [
+        { "trigger_id": "expr_brows_angry", "label": "Brows: Angry", "category": "Facial Expression", "subcategory": "Brows", "type": "EXPRESSION" },
+        { "trigger_id": "expr_smile_soft",  "label": "Smile (Soft)",  "category": "Facial Expression", "subcategory": "Mouth", "type": "EXPRESSION" },
+        { "trigger_id": "pos_screen_left",  "label": "Screen: Left",  "category": "Position", "subcategory": "Screen Position", "type": "STATE" },
+        { "trigger_id": "pos_facing_right", "label": "Facing: Right", "category": "Position", "subcategory": "Facing (Head)", "type": "STATE" },
+        { "trigger_id": "gest_point_right", "label": "Point (Right)", "category": "Gestures", "subcategory": "Hands", "type": "ACTION", "duration_ms": 600 },
+        { "trigger_id": "gest_wave_short",  "label": "Wave (Short)",  "category": "Gestures", "subcategory": "Hands", "type": "ACTION", "duration_ms": 800 },
+        { "trigger_id": "move_nod_yes",     "label": "Nod (Yes)",     "category": "Movement", "subcategory": "Head", "type": "ACTION", "duration_ms": 500 },
+        { "trigger_id": "move_lean_left",   "label": "Lean Left",     "category": "Movement", "subcategory": "Torso/Lean", "type": "ACTION", "duration_ms": 450 }
+      ]
+    }
+  ]
+}
